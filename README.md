@@ -65,6 +65,18 @@ The emulator has been tested using following test ROMs:
 - Improve timing accuracy and instruction scheduling.
 - Add support for different display resolutions and colour palettes.
 
+## Useful Links
+- https://tobiasvl.github.io/blog/write-a-chip-8-emulator/#instructions
+- https://wiki.libsdl.org/SDL3/CategoryInit
+- https://johnearnest.github.io/Octo/docs/chip8ref.pdf
+- https://en.wikipedia.org/wiki/CHIP-8
+- https://github.com/dmatlack/chip8/blob/master/roms/
+- https://github.com/trapexit/chip-8_documentation
+- https://archive.org/details/bitsavers_rcacosmacCManual1978_6956559/
+- https://github.com/queso-fuego/chip8_emulator_c/blob/master/chip8.c
+- https://github.com/Timendus/chip8-test-suite#quirks-test
+- [https://www.youtube.com/watch?v=_h5lBdQVJLg](https://www.youtube.com/watch?v=YvZ3LGaNiS0&list=PLT7NbkyNWaqbyBMzdySdqjnfUFxt8rnU_&index=1)
+
 ## License
 
 MIT-License
